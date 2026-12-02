@@ -15,7 +15,7 @@
   if(!loader || !fill || !pctEl || !statusEl || !captionEl || !liveEl ||
      lineEls.some(line => !line) || !compileEl || !runEl || !outputEl) return;
 
-  const minimumDuration = 18000;
+  const minimumDuration = 6000;
   const sourceLines = [
     'public class Welcome {',
     '    public static void main(String[] args) {',
@@ -55,8 +55,8 @@
     row?.classList.add('is-typing');
     for(const character of text){
       element.textContent += character;
-      const baseDelay = 62 + Math.random() * 48;
-      const punctuationPause = /[.{(;,]/.test(character) ? 100 + Math.random() * 100 : 0;
+      const baseDelay = 22 + Math.random() * 18;
+      const punctuationPause = /[.{(;,]/.test(character) ? 40 + Math.random() * 40 : 0;
       await wait(baseDelay + punctuationPause);
     }
     delete element.dataset.typing;
