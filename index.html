@@ -3,425 +3,78 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Siyamthanda Ndzipha — Java Developer & Tech Mentor</title>
+<meta name="theme-color" content="#0c0b10">
+<meta name="description" content="Siyamthanda Ndzipha - final-year software engineering student, backend developer and cloud computing enthusiast.">
+<title>Siyamthanda Ndzipha | Software Engineer in Progress</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="loading">
-
-<div id="loader" aria-live="off">
-  <div class="loader-glow"></div>
-  <div class="loader-grid"></div>
-
-  <div class="hello-window">
-    <div class="hello-window-head">
-      <div class="hello-traffic" aria-hidden="true"><span></span><span></span><span></span></div>
-      <span>hello-world.java</span>
-      <span class="hello-live" id="helloLive">JAVA / READY</span>
-    </div>
-    <div class="hello-code" aria-label="Java program being typed">
-      <div class="hello-code-row"><span class="hello-line-number">01</span><code id="helloLine1"></code></div>
-      <div class="hello-code-row"><span class="hello-line-number">02</span><code id="helloLine2"></code></div>
-      <div class="hello-code-row"><span class="hello-line-number">03</span><code id="helloLine3"></code></div>
-      <div class="hello-code-row"><span class="hello-line-number">04</span><code id="helloLine4"></code></div>
-      <div class="hello-code-row"><span class="hello-line-number">05</span><code id="helloLine5"></code></div>
-      <div class="hello-console-row" id="compileCommand"></div>
-      <div class="hello-console-row" id="runCommand"></div>
-      <div class="hello-console-row hello-output-row" id="helloOutput"></div>
-    </div>
-  </div>
-
-  <div class="loader-caption" id="loaderCaption">Getting things ready...</div>
-
-  <div class="loader-bar-wrap">
-    <div class="loader-track">
-      <div class="loader-fill" id="loaderFill"></div>
-    </div>
-    <div class="loader-text">
-      <span class="status" id="loaderStatus" role="status" aria-live="polite">Loading...</span>
-      <span class="pct" id="loaderPct">0%</span>
-    </div>
-  </div>
-</div>
-
-<div class="chrome">
-  <div class="tabbar">
-    <div class="traffic"><span></span><span></span><span></span></div>
-    <div class="filename">portfolio.java</div>
-    <nav class="tabnav">
-      <button data-target="#hero">Home</button>
-      <button data-target="#about">About</button>
-      <button data-target="#education">Education</button>
-      <button data-target="#skills">Skills</button>
-      <button data-target="#projects">Projects</button>
-      <button data-target="#tutoring">Tutoring</button>
-      <button data-target="#contact">Contact</button>
-    </nav>
-  </div>
-  <div class="pipeline">
-    <div class="pipeline-track">
-      <div class="pipeline-fill" id="pipelineFill"></div>
-    </div>
-    <div class="pipeline-label">
-      <span class="stage" id="pipelineStage">$ mvn clean install — INIT</span>
-      <span class="pct" id="pipelinePct">0%</span>
-    </div>
-  </div>
-</div>
-
+<body>
+<div class="ambient" aria-hidden="true"><div class="galaxy"></div><div class="particles" id="particles"></div></div>
+<header class="header"><div class="container nav">
+<a class="brand" href="#home" aria-label="Siyamthanda Ndzipha home"><span class="brand-mark">SN</span><span>Siyamthanda</span></a>
+<button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation">☰</button>
+<nav class="nav-links" id="navLinks" aria-label="Main navigation">
+<a href="#home">Home</a><a href="#about">About</a><a href="#skills">Techstack</a><a href="#projects">Projects</a><a href="#learning">Learning</a><a href="#experience">Experience</a>
+</nav><a class="nav-contact" href="#contact">Let's talk</a>
+</div></header>
 <main>
-
-  <section class="hero" id="hero">
-    <div class="terminal">
-      <div class="terminal-head">
-        <span></span><span></span><span></span>
-        <div class="terminal-title">zsh — sndzipha@wethinkcode</div>
-      </div>
-      <div class="terminal-body">
-        <div><span class="prompt">$</span> <span class="cmd">whoami</span></div>
-        <div class="out"><b>Siyamthanda Ndzipha</b> — Aspiring Software Cloud / DevOps Engineer</div>
-
-        <div><span class="prompt">$</span> <span class="cmd">cat status.log</span></div>
-        <div class="out">
-          I'm a Software Engineering student passionate about building innovative software solutions, developing backend systems, and exploring cloud technologies. Currently studying at <b>WeThinkCode_</b>, I'm focused on improving my skills in Java, Python, Spring Boot, and AWS. I'm always eager to learn, collaborate, and take on new challenges. Check out my work below!<span class="cursor"></span>
-        </div>
-      </div>
-    </div>
-    <div class="cta-row">
-      <a class="btn-cv" href="files/Siyamthanda_Ndzipha_Resumee.pdf" download>
-        <span class="dl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg></span>
-        Download CV
-      </a>
-    </div>
-  </section>
-
-  <section id="about">
-    <p class="eyebrow">about</p>
-    <h2>Profile</h2>
-    <div class="about-grid">
-      <div class="json-card">
-<pre style="margin:0; white-space:pre-wrap;">{
-  <span class="k">"name"</span><span class="punct">:</span> <span class="s">"Siyamthanda Ndzipha"</span>,
-  <span class="k">"role"</span><span class="punct">:</span> <span class="s">"Peer Tutor / Tech Mentor"</span>,
-  <span class="k">"based_at"</span><span class="punct">:</span> <span class="s">"WeThinkCode_"</span>,
-  <span class="k">"studying"</span><span class="punct">:</span> <span class="s">"Software Engineering"</span>,
-  <span class="k">"enjoys"</span><span class="punct">:</span> [<span class="s">"building backend services in Java"</span>, <span class="s">"collaborating with peers"</span>],
-  <span class="k">"currently_learning"</span><span class="punct">:</span> [<span class="s">"Cloud"</span>, <span class="s">"System Integration"</span>, <span class="s">"APIs"</span>, <span class="s">"Legacy Code / Brownfields"</span>]
-}</pre>
-      </div>
-    </div>
-  </section>
-
-  <section id="education">
-    <p class="eyebrow">education</p>
-    <h2>$ cat education.log</h2>
-
-    <div class="log-entry">
-      <div class="log-meta"><span class="hash">2025 — current</span> · in progress</div>
-      <div class="log-title">WeThinkCode_ — Software Engineering</div>
-      <div class="log-tags"><span>Java</span><span>OOP</span><span>Python</span><span>SQL</span><span>REST APIs</span><span>JUnit</span><span>CI/CD</span><span>GitLab</span><span>Docker</span><span>AWS Cloud Computing</span><span>Brownfields Development</span></div>
-      <p>Full-time software engineering programme focused on building software solutions, backend development, object-oriented programming, software testing, and cloud technologies. Gaining hands-on experience working with legacy codebases, developing APIs, implementing CI/CD pipelines, and collaborating on real-world projects. Also serving as a Peer Tutor, supporting fellow students with programming and technical concepts.</p>
-    </div>
-
-    <div class="log-entry">
-      <div class="log-meta"><span class="hash">2025</span> · not completed</div>
-      <div class="log-title">Durban University of Technology — Dip. in Application Development</div>
-      <div class="log-tags"><span>Applications Development 1A</span><span>Business Fundamentals 1</span><span>Information Systems 1</span><span>ICT Literacy and Skills</span><span>Fundamentals of Computer Security</span><span>IT Logic &amp; Technology</span><span>Operating Systems</span><span>Skills Development</span></div>
-      <p>Studied application development with a focus on C#. Left the diploma after realising the coursework centred on Windows Forms applications — territory I'd already covered at College of Cape Town — and chose to move on rather than repeat the same ground.</p>
-    </div>
-
-    <div class="log-entry">
-      <div class="log-meta"><span class="hash">2021 — 2023</span> · completed</div>
-      <div class="log-title">College of Cape Town — IT and Computer Science, Level 4</div>
-      <div class="log-tags"><span>VB.NET</span><span>Windows Forms</span><span>SQL</span><span>Systems Analysis &amp; Design</span><span>UI Design / Figma</span><span>Computer Literacy</span></div>
-      <p>Built desktop applications using Visual Basic .NET and Windows Forms. Also covered SQL, Systems Analysis and Design, Computer Literacy, and multimedia / UI design — including wireframing in Figma.</p>
-    </div>
-
-    <div class="education-badges">
-    <p class="eyebrow">courses &amp; badges</p>
-    <h3 class="badges-title">$ aws educate --badges</h3>
-    <div class="badge-carousel" role="region" aria-label="AWS Educate badges">
-      <button class="badge-arrow badge-prev" type="button" aria-label="Previous badge">
-        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
-      </button>
-      <div class="badge-viewport" id="badgeViewport" tabindex="0" aria-label="AWS Educate badge carousel">
-       <div class="badge-track">
-      <article class="badge-card">
-        <img src="files/badges/aws-educate-introduction-to-cloud-101-training-badg.png" alt="AWS Educate Introduction to Cloud 101 badge" loading="lazy">
-        <h3>Introduction to Cloud 101</h3>
-        <p>AWS Educate</p>
-      </article>
-      <article class="badge-card">
-        <img src="files/badges/aws-educate-getting-started-with-compute-training-b.png" alt="AWS Educate Getting Started with Compute badge" loading="lazy">
-        <h3>Getting Started with Compute</h3>
-        <p>AWS Educate</p>
-      </article>
-      <article class="badge-card">
-        <img src="files/badges/aws-educate-getting-started-with-networking-trainin.png" alt="AWS Educate Getting Started with Networking badge" loading="lazy">
-        <h3>Getting Started with Networking</h3>
-        <p>AWS Educate</p>
-      </article>
-      <article class="badge-card">
-        <img src="files/badges/aws-educate-getting-started-with-storage-training-b.png" alt="AWS Educate Getting Started with Storage badge" loading="lazy">
-        <h3>Getting Started with Storage</h3>
-        <p>AWS Educate</p>
-      </article>
-      <article class="badge-card">
-        <img src="files/badges/aws-educate-getting-started-with-databases-training.png" alt="AWS Educate Getting Started with Databases badge" loading="lazy">
-        <h3>Getting Started with Databases</h3>
-        <p>AWS Educate</p>
-      </article>
-      <article class="badge-card">
-        <img src="files/badges/aws-educate-getting-started-with-cloud-ops-training.png" alt="AWS Educate Getting Started with Cloud Ops badge" loading="lazy">
-        <h3>Getting Started with Cloud Ops</h3>
-        <p>AWS Educate</p>
-      </article>
-       </div>
-      </div>
-      <button class="badge-arrow badge-next" type="button" aria-label="Next badge">
-        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
-      </button>
-    </div>
-    <div class="badge-dots" role="group" aria-label="Choose a badge">
-      <button class="badge-dot" type="button" aria-label="Show Introduction to Cloud 101 badge" aria-current="true"></button>
-      <button class="badge-dot" type="button" aria-label="Show Getting Started with Compute badge" aria-current="false"></button>
-      <button class="badge-dot" type="button" aria-label="Show Getting Started with Networking badge" aria-current="false"></button>
-      <button class="badge-dot" type="button" aria-label="Show Getting Started with Storage badge" aria-current="false"></button>
-      <button class="badge-dot" type="button" aria-label="Show Getting Started with Databases badge" aria-current="false"></button>
-      <button class="badge-dot" type="button" aria-label="Show Getting Started with Cloud Ops badge" aria-current="false"></button>
-    </div>
-    </div>
-  </section>
-
-  <section id="skills">
-    <p class="eyebrow">skills</p>
-    <h2>Build meters</h2>
-
-    <div class="meter-row" data-level="80">
-      <div class="meter-top"><span class="name"><span class="skill-icon"><svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg"><path fill="#0074BD" d="M47.617 98.12s-4.767 2.774 3.397 3.71c9.892 1.13 14.947.968 25.845-1.092 0 0 2.871 1.795 6.873 3.351-24.439 10.47-55.308-.607-36.115-5.969zm-2.988-13.665s-5.348 3.959 2.823 4.805c10.567 1.091 18.91 1.18 33.354-1.6 0 0 1.993 2.025 5.132 3.131-29.542 8.64-62.446.68-41.309-6.336z"/><path fill="#EA2D2E" d="M69.802 61.271c6.025 6.935-1.58 13.17-1.58 13.17s15.289-7.891 8.269-17.777c-6.559-9.215-11.587-13.792 15.635-29.58 0 .001-42.731 10.67-22.324 34.187z"/><path fill="#0074BD" d="M102.123 108.229s3.529 2.91-3.888 5.159c-14.102 4.272-58.706 5.56-71.094.171-4.451-1.938 3.899-4.625 6.526-5.192 2.739-.593 4.303-.485 4.303-.485-4.953-3.487-32.013 6.85-13.743 9.815 49.821 8.076 90.817-3.637 77.896-9.468zM49.912 70.294s-22.686 5.389-8.033 7.348c6.188.828 18.518.638 30.011-.326 9.39-.789 18.813-2.474 18.813-2.474s-3.308 1.419-5.704 3.053c-23.042 6.061-67.544 3.238-54.731-2.958 10.832-5.239 19.644-4.643 19.644-4.643zm40.697 22.747c23.421-12.167 12.591-23.86 5.032-22.285-1.848.385-2.677.72-2.677.72s.688-1.079 2-1.543c14.953-5.255 26.451 15.503-4.823 23.725 0-.002.359-.327.468-.617z"/><path fill="#EA2D2E" d="M76.491 1.587S89.459 14.563 64.188 34.51c-20.266 16.006-4.621 25.13-.007 35.559-11.831-10.673-20.509-20.07-14.688-28.815C58.041 28.42 81.722 22.195 76.491 1.587z"/><path fill="#0074BD" d="M52.214 126.021c22.476 1.437 57-.8 57.817-11.436 0 0-1.571 4.032-18.577 7.231-19.186 3.612-42.854 3.191-56.887.874 0 .001 2.875 2.381 17.647 3.331z"/></svg></span>Java</span><span class="note">OOP, collections, JUnit</span><span class="val">80%</span></div>
-      <div class="meter-track"><div class="meter-fill"></div></div>
-    </div>
-
-    <div class="meter-row" data-level="92">
-      <div class="meter-top"><span class="name"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/><path d="M11 7h2a2 2 0 0 1 2 2v4"/></svg></span>OOP Design</span><span class="note">inheritance, polymorphism</span><span class="val">92%</span></div>
-      <div class="meter-track"><div class="meter-fill"></div></div>
-    </div>
-
-    <div class="meter-row" data-level="85">
-      <div class="meter-top"><span class="name"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></span>Debugging</span><span class="note">command classes, race conditions, ports</span><span class="val">85%</span></div>
-      <div class="meter-track"><div class="meter-fill"></div></div>
-    </div>
-
-    <div class="meter-row" data-level="80">
-      <div class="meter-top"><span class="name"><span class="skill-icon"><svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg"><path fill="#F34F29" d="M124.737 58.378L69.621 3.264c-3.172-3.174-8.32-3.174-11.497 0L46.68 14.71l14.518 14.518c3.375-1.139 7.243-.375 9.932 2.314 2.703 2.706 3.461 6.607 2.294 9.993l13.992 13.993c3.385-1.167 7.292-.413 9.994 2.295 3.78 3.777 3.78 9.9 0 13.679a9.673 9.673 0 01-13.683 0 9.677 9.677 0 01-2.105-10.521L68.574 47.933l-.002 34.341a9.708 9.708 0 012.559 1.828c3.778 3.777 3.778 9.898 0 13.683-3.779 3.777-9.904 3.777-13.679 0-3.778-3.784-3.778-9.905 0-13.683a9.65 9.65 0 013.167-2.11V47.333a9.581 9.581 0 01-3.167-2.111c-2.862-2.86-3.551-7.06-2.083-10.576L41.056 20.333 3.264 58.123a8.133 8.133 0 000 11.5l55.117 55.114c3.174 3.174 8.32 3.174 11.499 0l54.858-54.858a8.135 8.135 0 00-.001-11.501z"/></svg></span>Git &amp; GitLab</span><span class="note">branching, merges, CI/CD</span><span class="val">80%</span></div>
-      <div class="meter-track"><div class="meter-fill"></div></div>
-    </div>
-
-    <div class="meter-row" data-level="75">
-      <div class="meter-top"><span class="name"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v5l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/></svg></span>Testing (JUnit)</span><span class="note">unit + acceptance tests</span><span class="val">75%</span></div>
-      <div class="meter-track"><div class="meter-fill"></div></div>
-    </div>
-
-    <div class="meter-row" data-level="10">
-      <div class="meter-top"><span class="name"><span class="skill-icon"><svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg"><path fill="#77bc1f" d="M116.452 6.643a59.104 59.104 0 01-6.837 12.136A64.249 64.249 0 0064.205-.026C28.984-.026 0 28.982 0 64.242a64.316 64.316 0 0019.945 46.562l2.368 2.1a64.22 64.22 0 0041.358 15.122c33.487 0 61.637-26.24 64.021-59.683 1.751-16.371-3.051-37.077-11.24-61.7zM29.067 111.17a5.5 5.5 0 01-4.269 2.034c-3.018 0-5.487-2.484-5.487-5.502 0-3.017 2.485-5.501 5.487-5.501 1.25 0 2.485.433 3.452 1.234 2.351 1.9 2.718 5.384.817 7.735zm87.119-19.238c-15.843 21.122-49.68 14.003-71.376 15.02 0 0-3.852.234-7.721.867 0 0 1.45-.617 3.335-1.334 15.226-5.301 22.43-6.335 31.685-11.086 17.427-8.869 34.654-28.274 38.24-48.463-6.637 19.422-26.75 36.11-45.077 42.895-12.557 4.635-35.238 9.136-35.238 9.136l-.917-.484c-15.442-7.518-15.91-40.977 12.157-51.78 12.291-4.735 24.048-2.134 37.323-5.302 14.175-3.367 30.568-14.004 37.238-27.874 7.471 22.19 16.46 56.932.35 78.405z"/></svg></span>Spring Boot</span><span class="note">MySQL integration, in progress</span><span class="val">10%</span></div>
-      <div class="meter-track"><div class="meter-fill"></div></div>
-    </div>
-
-    <div class="meter-row" data-level="85">
-      <div class="meter-top"><span class="name"><span class="skill-icon"><svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg"><path fill="#00618A" d="M117.688 98.242c-6.973-.191-12.297.461-16.852 2.379-1.293.547-3.355.559-3.566 2.18.711.746.82 1.859 1.387 2.777 1.086 1.754 2.922 4.113 4.559 5.352 1.789 1.348 3.633 2.793 5.551 3.961 3.414 2.082 7.223 3.27 10.504 5.352 1.938 1.23 3.859 2.777 5.75 4.164.934.684 1.563 1.75 2.773 2.18v-.195c-.637-.812-.801-1.93-1.387-2.777l-2.578-2.578c-2.52-3.344-5.719-6.281-9.117-8.719-2.711-1.949-8.781-4.578-9.91-7.73l-.199-.199c1.922-.219 4.172-.914 5.949-1.391 2.98-.797 5.645-.59 8.719-1.387l4.164-1.187v-.793c-1.555-1.594-2.664-3.707-4.359-5.152-4.441-3.781-9.285-7.555-14.273-10.703-2.766-1.746-6.184-2.883-9.117-4.363-.988-.496-2.719-.758-3.371-1.586-1.539-1.961-2.379-4.449-3.566-6.738-2.488-4.793-4.93-10.023-7.137-15.066-1.504-3.437-2.484-6.828-4.359-9.91-9-14.797-18.687-23.73-33.695-32.508-3.195-1.867-7.039-2.605-11.102-3.57l-6.543-.395c-1.332-.555-2.715-2.184-3.965-2.977C16.977 3.52 4.223-3.312.539 5.672-1.785 11.34 4.016 16.871 6.09 19.746c1.457 2.012 3.32 4.273 4.359 6.539.688 1.492.805 2.984 1.391 4.559 1.438 3.883 2.695 8.109 4.559 11.695.941 1.816 1.98 3.727 3.172 5.352.727.996 1.98 1.438 2.18 2.973-1.227 1.715-1.297 4.375-1.984 6.543-3.098 9.77-1.926 21.91 2.578 29.137 1.383 2.223 4.641 6.98 9.117 5.156 3.918-1.598 3.043-6.539 4.164-10.902.254-.988.098-1.715.594-2.379v.199l3.57 7.133c2.641 4.254 7.324 8.699 11.297 11.699 2.059 1.555 3.68 4.242 6.344 5.152v-.199h-.199c-.516-.805-1.324-1.137-1.98-1.781-1.551-1.523-3.277-3.414-4.559-5.156-3.613-4.902-6.805-10.27-9.711-15.855-1.391-2.668-2.598-5.609-3.77-8.324-.453-1.047-.445-2.633-1.387-3.172-1.281 1.988-3.172 3.598-4.164 5.945-1.582 3.754-1.789 8.336-2.375 13.082-.348.125-.195.039-.398.199-2.762-.668-3.73-3.508-4.758-5.949-2.594-6.164-3.078-16.09-.793-23.191.59-1.836 3.262-7.617 2.18-9.316-.516-1.691-2.219-2.672-3.172-3.965-1.18-1.598-2.355-3.703-3.172-5.551-2.125-4.805-3.113-10.203-5.352-15.062-1.07-2.324-2.875-4.676-4.359-6.738-1.645-2.289-3.484-3.977-4.758-6.742-.453-.984-1.066-2.559-.398-3.566.215-.684.516-.969 1.191-1.191 1.148-.887 4.352.297 5.547.793 3.18 1.32 5.832 2.578 8.527 4.363 1.289.855 2.598 2.512 4.16 2.973h1.785c2.789.641 5.914.195 8.523.988 4.609 1.402 8.738 3.582 12.488 5.949 11.422 7.215 20.766 17.48 27.156 29.734 1.027 1.973 1.473 3.852 2.379 5.945 1.824 4.219 4.125 8.559 5.941 12.688 1.816 4.113 3.582 8.27 6.148 11.695 1.348 1.801 6.551 2.766 8.918 3.766 1.66.699 4.379 1.43 5.949 2.379 3 1.809 5.906 3.965 8.723 5.945 1.402.992 5.73 3.168 5.945 4.957zm-88.605-75.52c-1.453-.027-2.48.156-3.566.395v.199h.195c.695 1.422 1.918 2.34 2.777 3.566l1.98 4.164.199-.195c1.227-.867 1.789-2.25 1.781-4.363-.492-.52-.562-1.164-.992-1.785-.562-.824-1.66-1.289-2.375-1.98zm0 0"/></svg></span>SQL &amp; Databases</span><span class="note">MySQL, relational design</span><span class="val">85%</span></div>
-      <div class="meter-track"><div class="meter-fill"></div></div>
-    </div>
-
-    <div class="meter-row" data-level="90">
-      <div class="meter-top"><span class="name"><span class="skill-icon"><svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg"><linearGradient id="python-original-a" gradientUnits="userSpaceOnUse" x1="70.252" y1="1237.476" x2="170.659" y2="1151.089" gradientTransform="matrix(.563 0 0 -.568 -29.215 707.817)"><stop offset="0" stop-color="#5A9FD4"/><stop offset="1" stop-color="#306998"/></linearGradient><linearGradient id="python-original-b" gradientUnits="userSpaceOnUse" x1="209.474" y1="1098.811" x2="173.62" y2="1149.537" gradientTransform="matrix(.563 0 0 -.568 -29.215 707.817)"><stop offset="0" stop-color="#FFD43B"/><stop offset="1" stop-color="#FFE873"/></linearGradient><path fill="url(#python-original-a)" d="M63.391 1.988c-4.222.02-8.252.379-11.8 1.007-10.45 1.846-12.346 5.71-12.346 12.837v9.411h24.693v3.137H29.977c-7.176 0-13.46 4.313-15.426 12.521-2.268 9.405-2.368 15.275 0 25.096 1.755 7.311 5.947 12.519 13.124 12.519h8.491V67.234c0-8.151 7.051-15.34 15.426-15.34h24.665c6.866 0 12.346-5.654 12.346-12.548V15.833c0-6.693-5.646-11.72-12.346-12.837-4.244-.706-8.645-1.027-12.866-1.008zM50.037 9.557c2.55 0 4.634 2.117 4.634 4.721 0 2.593-2.083 4.69-4.634 4.69-2.56 0-4.633-2.097-4.633-4.69-.001-2.604 2.073-4.721 4.633-4.721z" transform="translate(0 10.26)"/><path fill="url(#python-original-b)" d="M91.682 28.38v10.966c0 8.5-7.208 15.655-15.426 15.655H51.591c-6.756 0-12.346 5.783-12.346 12.549v23.515c0 6.691 5.818 10.628 12.346 12.547 7.816 2.297 15.312 2.713 24.665 0 6.216-1.801 12.346-5.423 12.346-12.547v-9.412H63.938v-3.138h37.012c7.176 0 9.852-5.005 12.348-12.519 2.578-7.735 2.467-15.174 0-25.096-1.774-7.145-5.161-12.521-12.348-12.521h-9.268zM77.809 87.927c2.561 0 4.634 2.097 4.634 4.692 0 2.602-2.074 4.719-4.634 4.719-2.55 0-4.633-2.117-4.633-4.719 0-2.595 2.083-4.692 4.633-4.692z" transform="translate(0 10.26)"/></svg></span>Python</span><span class="note">fundamentals — WeThinkCode_</span><span class="val">90%</span></div>
-      <div class="meter-track"><div class="meter-fill"></div></div>
-    </div>
-
-    <div class="meter-row" data-level="55">
-      <div class="meter-top"><span class="name"><span class="skill-icon"><svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg"><path fill="#9B4F96" d="M115.4 30.7L67.1 2.9c-.8-.5-1.9-.7-3.1-.7-1.2 0-2.3.3-3.1.7l-48 27.9c-1.7 1-2.9 3.5-2.9 5.4v55.7c0 1.1.2 2.4 1 3.5l106.8-62c-.6-1.2-1.5-2.1-2.4-2.7z"/><path fill="#68217A" d="M10.7 95.3c.5.8 1.2 1.5 1.9 1.9l48.2 27.9c.8.5 1.9.7 3.1.7 1.2 0 2.3-.3 3.1-.7l48-27.9c1.7-1 2.9-3.5 2.9-5.4V36.1c0-.9-.1-1.9-.6-2.8l-106.6 62z"/><path fill="#fff" d="M85.3 76.1C81.1 83.5 73.1 88.5 64 88.5c-13.5 0-24.5-11-24.5-24.5s11-24.5 24.5-24.5c9.1 0 17.1 5 21.3 12.5l13-7.5c-6.8-11.9-19.6-20-34.3-20-21.8 0-39.5 17.7-39.5 39.5s17.7 39.5 39.5 39.5c14.6 0 27.4-8 34.2-19.8l-12.9-7.6zM97 66.2l.9-4.3h-4.2v-4.7h5.1L100 51h4.9l-1.2 6.1h3.8l1.2-6.1h4.8l-1.2 6.1h2.4v4.7h-3.3l-.9 4.3h4.2v4.7h-5.1l-1.2 6h-4.9l1.2-6h-3.8l-1.2 6h-4.8l1.2-6h-2.4v-4.7H97zm4.8 0h3.8l.9-4.3h-3.8l-.9 4.3z"/></svg></span>C#</span><span class="note">Windows Forms — Durban University of Technology</span><span class="val">55%</span></div>
-      <div class="meter-track"><div class="meter-fill"></div></div>
-    </div>
-
-    <div class="meter-row" data-level="50">
-      <div class="meter-top"><span class="name"><span class="skill-icon"><svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" fill="#3A4D54" d="M73.8 50.8h11.3v11.5h5.7c2.6 0 5.3-.5 7.8-1.3 1.2-.4 2.6-1 3.8-1.7-1.6-2.1-2.4-4.7-2.6-7.3-.3-3.5.4-8.1 2.8-10.8l1.2-1.4 1.4 1.1c3.6 2.9 6.5 6.8 7.1 11.4 4.3-1.3 9.3-1 13.1 1.2l1.5.9-.8 1.6c-3.2 6.2-9.9 8.2-16.4 7.8-9.8 24.3-31 35.8-56.8 35.8-13.3 0-25.5-5-32.5-16.8l-.1-.2-1-2.1c-2.4-5.2-3.1-10.9-2.6-16.6l.2-1.7h9.6V50.8h11.3V39.6h22.5V28.3h13.5v22.5z"/><path fill="#00AADA" d="M110.4 55.1c.8-5.9-3.6-10.5-6.4-12.7-3.1 3.6-3.6 13.2 1.3 17.2-2.8 2.4-8.5 4.7-14.5 4.7H18.6c-.6 6.2.5 11.9 3 16.8l.8 1.5c.5.9 1.1 1.7 1.7 2.6 3 .2 5.7.3 8.2.2 4.9-.1 8.9-.7 12-1.7.5-.2.9.1 1.1.5.2.5-.1.9-.5 1.1-.4.1-.8.3-1.3.4-2.4.7-5 1.1-8.3 1.3h-.6c-1.3.1-2.7.1-4.2.1-1.6 0-3.1 0-4.9-.1 6 6.8 15.4 10.8 27.2 10.8 25 0 46.2-11.1 55.5-35.9 6.7.7 13.1-1 16-6.7-4.5-2.7-10.5-1.8-13.9-.1z"/><path fill="#28B8EB" d="M110.4 55.1c.8-5.9-3.6-10.5-6.4-12.7-3.1 3.6-3.6 13.2 1.3 17.2-2.8 2.4-8.5 4.7-14.5 4.7h-68c-.3 9.5 3.2 16.7 9.5 21 4.9-.1 8.9-.7 12-1.7.5-.2.9.1 1.1.5.2.5-.1.9-.5 1.1-.4.1-.8.3-1.3.4-2.4.7-5.2 1.2-8.5 1.4l-.1-.1c8.5 4.4 20.8 4.3 35-1.1 15.8-6.1 30.6-17.7 40.9-30.9-.2.1-.4.1-.5.2z"/><path fill="#028BB8" d="M18.7 71.8c.4 3.3 1.4 6.4 2.9 9.3l.8 1.5c.5.9 1.1 1.7 1.7 2.6 3 .2 5.7.3 8.2.2 4.9-.1 8.9-.7 12-1.7.5-.2.9.1 1.1.5.2.5-.1.9-.5 1.1-.4.1-.8.3-1.3.4-2.4.7-5.2 1.2-8.5 1.4h-.4c-1.3.1-2.7.1-4.1.1-1.6 0-3.2 0-4.9-.1 6 6.8 15.5 10.8 27.3 10.8 21.4 0 40-8.1 50.8-26H18.7v-.1z"/><path fill="#019BC6" d="M23.5 71.8c1.3 5.8 4.3 10.4 8.8 13.5 4.9-.1 8.9-0.7 12-1.7.5-.2.9.1 1.1.5.2.5-.1.9-.5 1.1-.4.1-.8.3-1.3.4-2.4.7-5.2 1.2-8.6 1.4 8.5 4.4 20.8 4.3 34.9-1.1 8.5-3.3 16.8-8.2 24.2-14.1H23.5z"/><path fill-rule="evenodd" clip-rule="evenodd" fill="#00ACD3" d="M28.4 52.7h9.8v9.8h-9.8v-9.8zm.8.8h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm3-12h9.8v9.8h-9.8v-9.8zm.9.8h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z"/><path fill-rule="evenodd" clip-rule="evenodd" fill="#23C2EE" d="M39.6 52.7h9.8v9.8h-9.8v-9.8zm.9.8h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z"/><path fill-rule="evenodd" clip-rule="evenodd" fill="#00ACD3" d="M50.9 52.7h9.8v9.8h-9.8v-9.8zm.8.8h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z"/><path fill-rule="evenodd" clip-rule="evenodd" fill="#23C2EE" d="M50.9 41.5h9.8v9.8h-9.8v-9.8zm.8.8h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm3.1 10.4H72v9.8h-9.8v-9.8zm.8.8h.8v8.1H63v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z"/><path fill-rule="evenodd" clip-rule="evenodd" fill="#00ACD3" d="M62.2 41.5H72v9.8h-9.8v-9.8zm.8.8h.8v8.1H63v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z"/><path fill-rule="evenodd" clip-rule="evenodd" fill="#23C2EE" d="M62.2 30.2H72V40h-9.8v-9.8zm.8.8h.8v8.1H63V31zm1.5 0h.8v8.1h-.8V31zm1.4 0h.8v8.1h-.8V31zm1.5 0h.8v8.1h-.8V31zm1.5 0h.8v8.1h-.8V31zm1.5 0h.8v8.1h-.8V31z"/><path fill-rule="evenodd" clip-rule="evenodd" fill="#00ACD3" d="M73.5 52.7h9.8v9.8h-9.8v-9.8zm.8.8h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z"/><path fill-rule="evenodd" clip-rule="evenodd" fill="#D4EEF1" d="M48.8 78.3c1.5 0 2.7 1.2 2.7 2.7 0 1.5-1.2 2.7-2.7 2.7-1.5 0-2.7-1.2-2.7-2.7 0-1.5 1.2-2.7 2.7-2.7"/><path fill-rule="evenodd" clip-rule="evenodd" fill="#3A4D54" d="M48.8 79.1c.2 0 .5 0 .7.1-.2.1-.4.4-.4.7 0 .4.4.8.8.8.3 0 .6-.2.7-.4.1.2.1.5.1.7 0 1.1-.9 1.9-1.9 1.9-1.1 0-1.9-.9-1.9-1.9 0-1 .8-1.9 1.9-1.9M1.1 72.8h125.4c-2.7-.7-8.6-1.6-7.7-5.2-5 5.7-16.9 4-20 1.2-3.4 4.9-23 3-24.3-.8-4.2 5-17.3 5-21.5 0-1.4 3.8-21 5.7-24.3.8-3 2.8-15 4.5-20-1.2 1.1 3.5-4.9 4.5-7.6 5.2"/><path fill="#BFDBE0" d="M56 97.8c-6.7-3.2-10.3-7.5-12.4-12.2-2.5.7-5.5 1.2-8.9 1.4-1.3.1-2.7.1-4.1.1-1.7 0-3.4 0-5.2-.1 6 6 13.6 10.7 27.5 10.8H56z"/><path fill="#D4EEF1" d="M46.1 89.9c-.9-1.3-1.8-2.8-2.5-4.3-2.5.7-5.5 1.2-8.9 1.4 2.3 1.2 5.7 2.4 11.4 2.9z"/></svg></span>Docker &amp; CI/CD</span><span class="note">containerizing services, pipelines</span><span class="val">50%</span></div>
-      <div class="meter-track"><div class="meter-fill"></div></div>
-    </div>
-
-    <div class="meter-row" data-level="55">
-      <div class="meter-top"><span class="name"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v7l4 4"/><circle cx="12" cy="14" r="8"/></svg></span>UI/UX Design</span><span class="note">wireframes, Figma — College of Cape Town</span><span class="val">55%</span></div>
-      <div class="meter-track"><div class="meter-fill"></div></div>
-    </div>
-
-    <div class="meter-row" data-level="90">
-      <div class="meter-top"><span class="name"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.35-9.5-8.5C.87 8.24 2.4 5 5.6 5c1.7 0 3 1 4.4 2.6C11.4 6 12.7 5 14.4 5c3.2 0 4.73 3.24 3.1 6.5C19 15.65 12 20 12 20z"/></svg></span>Mentoring &amp; Code Review</span><span class="note">peer tutoring, cohort support</span><span class="val">90%</span></div>
-      <div class="meter-track"><div class="meter-fill"></div></div>
-    </div>
-
-    <div class="meter-row" data-level="85">
-      <div class="meter-top"><span class="name"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="8" r="3"/><path d="M2 20c0-3 2.5-5 6-5s6 2 6 5M13 15.5c1-1 2.5-1.5 4-1.5 3 0 5 2 5 5"/></svg></span>Collaboration</span><span class="note">pairing, code reviews, teamwork</span><span class="val">85%</span></div>
-      <div class="meter-track"><div class="meter-fill"></div></div>
-    </div>
-
-    <div class="meter-row" data-level="30">
-      <div class="meter-top"><span class="name"><span class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 16.2A4.5 4.5 0 0 0 18 7.5a6 6 0 0 0-11.6 1.8A4 4 0 0 0 7 17h12"/></svg></span>AWS Cloud Computing</span><span class="note">cloud fundamentals, in progress</span><span class="val">30%</span></div>
-      <div class="meter-track"><div class="meter-fill"></div></div>
-    </div>
-  </section>
-
-  <section id="projects">
-    <p class="eyebrow">projects</p>
-    <h2>$ git log --oneline --stat</h2>
-
-    <div class="log-entry">
-      <div class="log-meta"><span class="hash">deployed</span> · AWS cloud project</div>
-      <div class="log-title">Portfolio Website — AWS Cloud Deployment</div>
-      <div class="log-tags"><span>AWS S3</span><span>AWS Lambda</span><span>Amazon SES</span><span>GitHub Actions</span></div>
-      <p>After learning AWS fundamentals through AWS Educate, I deployed my portfolio website to Amazon S3 and added a contact form that uses AWS Lambda to process submissions and Amazon SES to deliver messages to my inbox. I also set up GitHub Actions to deploy updates from my repository. Troubleshooting a successful pipeline that hadn't updated the live site taught me to verify deployed files instead of relying on a green build alone.</p>
-    </div>
-
-    <div class="log-entry">
-      <div class="log-meta"><span class="hash">in progress</span> · system integration project</div>
-      <div class="log-title">LogisticsConnect — Parcel Delivery Hub &amp; Transit Tracking</div>
-      <div class="log-tags"><span>Java</span><span>Javalin</span><span>REST APIs</span><span>ActiveMQ</span><span>Maven</span></div>
-      <p>A multi-service logistics platform for cleaning hub data, serving sorting-center information, tracking transit delay stages, and calculating estimated arrival windows. Building the services toward synchronous REST integration and asynchronous ActiveMQ messaging through the <code>package-status-topic</code>, with proactive delay alerts as the stretch goal.</p>
-      <a class="log-link" href="https://github.com/Ndzipha-devloveper/sin-001-logisticsconnect" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
-        View on GitHub
-      </a>
-    </div>
-
-    <div class="log-entry">
-      <div class="log-meta"><span class="hash">commit 7e2b881</span> · client project</div>
-      <div class="log-title">HairBySentle — Ecommerce + Appointment Booking</div>
-      <div class="log-tags"><span>Full Stack</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Java</span><span>Spring Boot</span><span>MySQL</span></div>
-      <p>An ecommerce website with appointment booking built in for a hair salon — customers can shop products and book appointments in one place. Currently working through entity relationships and dependency configuration to get the MySQL-backed data layer solid.</p>
-      <div class="project-links">
-        <a class="log-link" href="https://github.com/yourusername/hairbysentle" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
-          View on GitHub
-        </a>
-        <a class="log-link" href="https://ndzipha-devloveper.github.io/Hair-by-Sentle/" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
-          View live project
-        </a>
-      </div>
-    </div>
-
-    <div class="log-entry">
-      <div class="log-meta"><span class="hash">project</span> · health services</div>
-      <div class="log-title">HealthSafe</div>
-      <p>A hospital services project focused on ward status, emergency tracking, and staffing schedules.</p>
-      <a class="log-link" href="https://github.com/Ndzipha-devloveper/sin-000-healthsafe" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
-        View on GitHub
-      </a>
-    </div>
-  </section>
-
-  <section id="tutoring">
-    <p class="eyebrow">tutoring</p>
-    <h2>$ man peer-tutor</h2>
-    <div class="manpage">
-      <h3>NAME</h3>
-      <p>peer-tutor — Siyamthanda Ndzipha, WeThinkCode_ cohort</p>
-
-      <h3>DESCRIPTION</h3>
-      <p>Works one-on-one and in small groups with cohort members on:</p>
-      <ul>
-        <li><strong>OOP concepts</strong> — inheritance, polymorphism, design decisions</li>
-        <li><strong>Code review</strong> — reading real code, spotting issues, explaining why</li>
-        <li><strong>Debugging</strong> — pairing through a bug from symptom to root cause</li>
-        <li><strong>Git &amp; GitLab workflows</strong> — branching, merge conflicts, CI pipelines</li>
-      </ul>
-
-      <h3>SEE ALSO</h3>
-      <p>session review logs, cohort office hours</p>
-    </div>
-  </section>
-
-  <section id="contact">
-    <p class="eyebrow">contact</p>
-    <h2>$ contact --info</h2>
-    <div class="contact-card">
-      <div class="line"><span class="flag">--email</span> <a href="mailto:endzipha@gmail.com">endzipha@gmail.com</a></div>
-      <div class="line"><span class="flag">--phone</span> <a href="tel:+27622370670">+27 622 370 670</a></div>
-      <div class="line"><span class="flag">--github</span> <a href="https://github.com/Ndzipha-devloveper" target="_blank" rel="noopener">github.com/Ndzipha-devloveper</a></div>
-      <div class="line"><span class="flag">--linkedin</span> <a href="https://www.linkedin.com/in/siyamthanda-ndzipha-b8364a299/" target="_blank" rel="noopener">linkedin.com/in/siyamthanda-ndzipha-b8364a299/</a></div>
-
-      <div class="social-row">
-        <a class="social-icon" href="mailto:your.email@example.com" aria-label="Email" title="Email">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-        </a>
-        <a class="social-icon" href="https://github.com/Ndzipha-devloveper" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
-        </a>
-        <a class="social-icon" href="https://www.linkedin.com/in/siyamthanda-ndzipha-b8364a299/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4V8h4v1.5A6 6 0 0 1 16 8Z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-        </a>
-      </div>
-
-      <form class="contact-form" id="contactForm" novalidate>
-        <div class="field">
-          <label for="cf-name">name</label>
-          <input type="text" id="cf-name" name="name" required autocomplete="name" spellcheck="true" placeholder="Recruiter name">
-        </div>
-        <div class="field">
-          <label for="cf-company">company</label>
-          <input type="text" id="cf-company" name="company" autocomplete="organization" spellcheck="true" placeholder="Company name">
-        </div>
-        <div class="field">
-          <label for="cf-email">email</label>
-          <input type="email" id="cf-email" name="email" required autocomplete="email" spellcheck="false" placeholder="you@company.com">
-        </div>
-        <div class="field">
-          <label for="cf-role">opportunity / role</label>
-          <input type="text" id="cf-role" name="role" spellcheck="true" placeholder="e.g. Junior Java Developer">
-        </div>
-        <div class="field">
-          <label for="cf-subject">subject</label>
-          <input type="text" id="cf-subject" name="subject" required spellcheck="true" placeholder="Interested in your profile">
-        </div>
-        <div class="field">
-          <label for="cf-message">message</label>
-          <textarea id="cf-message" name="message" rows="5" required spellcheck="true" placeholder="Hi Siyamthanda, we'd love to chat about..."></textarea>
-        </div>
-        <div class="form-actions">
-          <button type="submit" class="btn btn-primary" id="cf-submit">
-            <span class="send-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="m22 2-7 20-4-9-9-4Z"/></svg></span>
-            <span class="send-label">Send message</span>
-          </button>
-        </div>
-        <div class="form-status" id="cf-status"></div>
-      </form>
-
-      <div class="success-modal" id="successModal" aria-hidden="true">
-        <div class="success-backdrop"></div>
-        <div class="success-dialog" role="dialog" aria-modal="true" aria-labelledby="successTitle">
-          <button class="success-close" id="successClose" type="button" aria-label="Close">×</button>
-          <div class="developer-face" aria-hidden="true">
-            <div class="dev-head">
-              <span class="dev-eye dev-eye-left"></span>
-              <span class="dev-eye dev-eye-right"></span>
-              <span class="dev-mouth"></span>
-            </div>
-            <span class="dev-arm"><span class="dev-hand"></span></span>
-          </div>
-          <div class="success-check">✓</div>
-          <h3 id="successTitle">Message sent!</h3>
-          <p>Thanks for showing interest in my work. I really appreciate you reaching out — I'll get back to you as soon as I can.</p>
-          <button class="btn btn-primary success-ok" id="successOk" type="button">Awesome, thanks!</button>
-        </div>
-      </div>
-    </div>
-  </section>
-
+<section class="hero" id="home">
+<div class="container hero-inner">
+<div class="hero-copy">
+<span class="kicker"SOFTWARE ENGINEERING · CLOUD / DevOps</span>
+<h1>Hello, I'm <span class="name">Siyamthanda Ndzipha</span></h1>
+<p class="hero-typed" aria-live="polite"><span id="typedText" class="typed-value">I am a final-year Software Engineering student.</span><span class="typed-cursor" aria-hidden="true"></span></p>
+<p class="hero-desc">I enjoy building practical software, working through backend problems and exploring how cloud technologies bring applications to life.</p>
+<div class="hero-actions"><a class="button" href="#projects">Explore my work <svg class="icon" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a class="button outline" id="downloadCv" href="files/Siyamthanda_Ndzipha_Resumee.pdf" download="Siyamthanda-Ndzipha-CV.pdf"><svg class="icon" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 20h16"/></svg> Download CV</a></div>
+<div class="socials"><span>Find me on</span><a href="https://github.com/Ndzipha-devloveper" target="_blank" rel="noopener">GitHub</a><a href="#contact">Contact</a></div>
+</div>
+<div class="hero-photo-wrap"><img class="hero-photo" src="assets/portrait.webp" alt="Portrait of Siyamthanda Ndzipha" fetchpriority="high"><span class="photo-caption">BUILD · LEARN · SHIP</span></div>
+</div>
+<div class="container hero-meta">BASED IN SOUTH AFRICA · OPEN TO OPPORTUNITIES</div>
+</section>
+<section class="section" id="about"><div class="container about-grid">
+<div data-reveal><span class="eyebrow">A LITTLE ABOUT ME</span><h2 class="section-title">Curious by nature.<br>Engineer by practice.</h2></div>
+<div class="about-copy" data-reveal><p class="about-statement">I'm a final-year software engineering student who enjoys understanding how things work underneath — then turning that understanding into something useful.</p><p>My main interests are backend development, software engineering and cloud computing. I enjoy working with Java, building APIs, shaping data and learning how applications are deployed and maintained.</p><p>Alongside my studies, I support other learners as a peer tutor and tech mentor. Helping someone understand a difficult concept has strengthened the way I approach problems myself.</p>
+<div class="about-facts"><div class="fact"><strong>WeThinkCode_</strong><span>Software Engineering</span></div><div class="fact"><strong>College of Cape Town</strong><span>NCV Level 4 · IT & Computer Science</span></div><div class="fact"><strong>Peer Tutor</strong><span>Learning through teaching</span></div></div>
+</div></div></section>
+<section class="section skills-section" id="skills"><div class="container"><div class="section-head" data-reveal><span class="eyebrow">MY WORKSPACE</span><h2 class="section-title">The tech I build with.</h2><p class="section-sub">A practical overview of the languages, frameworks, tools and development environments I have worked with or am actively learning.</p></div><div class="tech-groups"><div class="tech-group" data-reveal><div class="tech-group-head"><span class="eyebrow">01 / TOOLKIT</span><h3>Tech stack</h3><p>Languages, frameworks, databases & cloud</p></div><div class="tech-grid"><article class="tech-item"><span class="tech-mark"><svg class="tech-logo" viewBox="0 0 48 48" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M24 5c-8 6 9 7 0 14-6 5-1 8 4 9" stroke="#E76F00" stroke-width="3" stroke-linecap="round"/><path d="M11 30c6 4 20 4 26 0M14 36c5 3 15 3 20 0" stroke="#5382A1" stroke-width="3" stroke-linecap="round"/></svg></span><span class="tech-copy"><strong>Java</strong><small>Object-oriented programming</small></span><span class="tech-kind">Language</span></article><article class="tech-item"><span class="tech-mark"><svg class="tech-logo" viewBox="0 0 48 48" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M24 5c-9 0-10 4-10 10v7h20v-7c0-7-4-10-10-10Z" fill="#3776AB"/><path d="M24 43c9 0 10-4 10-10v-7H14v7c0 7 4 10 10 10Z" fill="#FFD343"/><circle cx="19" cy="12" r="2" fill="white"/><circle cx="29" cy="36" r="2" fill="#3776AB"/></svg></span><span class="tech-copy"><strong>Python</strong><small>Scripting and automation</small></span><span class="tech-kind">Language</span></article><article class="tech-item"><span class="tech-mark"><svg class="tech-logo" viewBox="0 0 48 48" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M8 33C3 22 13 8 26 8c6 0 11 3 14 8-10-2-14 5-18 11-4 5-8 7-14 6Z" fill="#6DB33F"/><path d="M11 38c10 3 21-1 27-9" stroke="#6DB33F" stroke-width="3" stroke-linecap="round"/></svg></span><span class="tech-copy"><strong>Spring Boot</strong><small>Java backend applications</small></span><span class="tech-kind">Framework</span></article><article class="tech-item"><span class="tech-mark"><svg class="tech-logo" viewBox="0 0 48 48" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="24" cy="10" rx="15" ry="6" fill="#4B91C8"/><path d="M9 10v27c0 8 30 8 30 0V10M9 22c0 8 30 8 30 0M9 33c0 8 30 8 30 0" stroke="#4B91C8" stroke-width="3" fill="none"/></svg></span><span class="tech-copy"><strong>SQL</strong><small>Relational queries and data</small></span><span class="tech-kind">Database</span></article><article class="tech-item"><span class="tech-mark"><svg class="tech-logo" viewBox="0 0 48 48" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M7 31c5-15 12-20 18-18 7 2 7 12 16 14M8 31c9-3 15-2 21 6" stroke="#00758F" stroke-width="4" stroke-linecap="round"/><circle cx="24" cy="13" r="3" fill="#F29111"/></svg></span><span class="tech-copy"><strong>MySQL</strong><small>Relational database management</small></span><span class="tech-kind">Database</span></article><article class="tech-item"><span class="tech-mark"><svg class="tech-logo" viewBox="0 0 48 48" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="18" fill="#0F80CC"/><path d="M12 29c8-11 17-14 25-14-6 6-10 12-14 19-4-1-8-2-11-5Z" fill="white"/></svg></span><span class="tech-copy"><strong>SQLite</strong><small>Lightweight relational database</small></span><span class="tech-kind">Database</span></article><article class="tech-item"><span class="tech-mark"><svg class="tech-logo" viewBox="0 0 48 48" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M9 12h30M9 24h30M9 36h30" stroke="#ddd" stroke-width="3" stroke-linecap="round"/><circle cx="15" cy="12" r="4" fill="#F21D36"/><circle cx="33" cy="24" r="4" fill="#F21D36"/><circle cx="21" cy="36" r="4" fill="#F21D36"/></svg></span><span class="tech-copy"><strong>REST APIs</strong><small>HTTP services and JSON integration</small></span><span class="tech-kind">Architecture</span></article><article class="tech-item"><span class="tech-mark"><svg class="tech-logo" viewBox="0 0 48 48" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M11 35h26c8 0 8-12 1-14-2-10-17-13-22-3-10-1-14 13-5 17Z" stroke="#62B5E5" stroke-width="3" fill="none"/><path d="M24 20v14m-6-6 6 6 6-6" stroke="#62B5E5" stroke-width="2.5" stroke-linecap="round"/></svg></span><span class="tech-copy"><strong>Cloud Computing</strong><small>Cloud concepts and AWS learning</small></span><span class="tech-kind">Cloud</span></article></div></div><div class="tech-group" data-reveal><div class="tech-group-head"><span class="eyebrow">02 / TOOLKIT</span><h3>Tools</h3><p>Build, version control & infrastructure</p></div><div class="tech-grid"><article class="tech-item"><span class="tech-mark"><svg class="tech-logo" viewBox="0 0 48 48" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="5" fill="#F05032"/><circle cx="36" cy="12" r="5" fill="#F05032"/><circle cx="24" cy="36" r="5" fill="#F05032"/><path d="M12 17v7c0 7 12 4 12 12M36 17v4c0 4-12 2-12 10" stroke="#F05032" stroke-width="3"/></svg></span><span class="tech-copy"><strong>Git</strong><small>Version control and collaboration</small></span><span class="tech-kind">Workflow</span></article><article class="tech-item"><span class="tech-mark"><svg class="tech-logo" viewBox="0 0 48 48" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="m24 5 17 10v18L24 43 7 33V15L24 5Z" stroke="#C71A36" stroke-width="3" fill="none"/><path d="m7 15 17 10 17-10M24 25v18" stroke="#C71A36" stroke-width="2.5"/></svg></span><span class="tech-copy"><strong>Maven</strong><small>Build and dependency management</small></span><span class="tech-kind">Build</span></article><article class="tech-item"><span class="tech-mark"><svg class="tech-logo" viewBox="0 0 48 48" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M7 20h7v7H7zm9 0h7v7h-7zm9 0h7v7h-7zm-9-9h7v7h-7zm9 0h7v7h-7z" fill="#2496ED"/><path d="M5 30h32c-2 8-8 11-17 11S7 37 5 30Zm32-7c5-3 7 0 8 2-3 2-6 2-9 1" fill="#2496ED"/></svg></span><span class="tech-copy"><strong>Docker</strong><small>Container fundamentals</small></span><span class="tech-kind">Containers</span></article><article class="tech-item"><span class="tech-mark"><svg class="tech-logo" viewBox="0 0 48 48" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M24 6c-8 0-11 8-11 17 0 4-5 8-4 12 1 5 7 5 12 2 2-1 8-1 10 0 5 3 11 2 12-3 1-4-5-8-5-12 0-8-4-16-14-16Z" fill="#eee"/><circle cx="19" cy="20" r="2" fill="#17131b"/><circle cx="29" cy="20" r="2" fill="#17131b"/><path d="m21 27 3 3 3-3" stroke="#F0A51B" stroke-width="2.5"/></svg></span><span class="tech-copy"><strong>Linux</strong><small>Command line and server workflows</small></span><span class="tech-kind">System</span></article><article class="tech-item"><span class="tech-mark"><svg class="tech-logo" viewBox="0 0 48 48" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M9 29c-6-2-5-12 2-13 3-9 15-11 21-4 7-2 12 4 10 11 4 6-1 11-7 11H13" stroke="#F2A900" stroke-width="3" fill="none"/><path d="M12 39c10 4 21 2 27-2" stroke="#F2A900" stroke-width="3" stroke-linecap="round"/></svg></span><span class="tech-copy"><strong>AWS</strong><small>EC2, S3, Lambda and cloud learning</small></span><span class="tech-kind">Cloud</span></article></div></div><div class="tech-group" data-reveal><div class="tech-group-head"><span class="eyebrow">03 / TOOLKIT</span><h3>IDEs & editors</h3><p>Development environments I have used</p></div><div class="tech-grid"><article class="tech-item"><span class="tech-mark"><svg class="tech-logo" viewBox="0 0 48 48" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="15" stroke="#9B6BCB" stroke-width="5"/><ellipse cx="24" cy="24" rx="21" ry="9" stroke="#F0A63A" stroke-width="3" transform="rotate(-25 24 24)"/></svg></span><span class="tech-copy"><strong>Eclipse</strong><small>Java development environment</small></span><span class="tech-kind">IDE</span></article><article class="tech-item"><span class="tech-mark"><svg class="tech-logo" viewBox="0 0 48 48" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="5" y="5" width="38" height="38" rx="8" fill="#22202D"/><path d="m12 15 9 8-7 8 8 6 8-10-7-8 7-5-7-5-8 6Z" fill="#F04B6A"/><path d="m28 13 8-5 5 5-6 8" fill="#20C5D8"/></svg></span><span class="tech-copy"><strong>IntelliJ IDEA</strong><small>Java and Maven projects</small></span><span class="tech-kind">IDE</span></article><article class="tech-item"><span class="tech-mark"><svg class="tech-logo" viewBox="0 0 48 48" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="m8 15 8 7L34 7l7 4v26l-7 4-18-15-8 7-5-4 8-9-8-9 5-4Zm8 7 18 13V13L16 22Z" fill="#A78BFA"/></svg></span><span class="tech-copy"><strong>Visual Studio</strong><small>Microsoft development environment</small></span><span class="tech-kind">IDE</span></article><article class="tech-item"><span class="tech-mark"><svg class="tech-logo" viewBox="0 0 48 48" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="m8 18 8-7 17-7 7 4v32l-7 4-17-7-8-7-5 4-3-4 8-8-8-8 3-4 5 4Zm8-2v16l17 7V9L16 16Z" fill="#36A9F5"/></svg></span><span class="tech-copy"><strong>Visual Studio Code</strong><small>Multi-language code editor</small></span><span class="tech-kind">Editor</span></article></div></div><div class="tech-group" data-reveal><div class="tech-group-head"><span class="eyebrow">04 / TOOLKIT</span><h3>Professional skills</h3><p>How I approach building software</p></div><div class="tech-grid"><article class="tech-item"><span class="tech-mark"><svg class="tech-logo" viewBox="0 0 48 48" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="10" stroke="#F2A13A" stroke-width="3"/><path d="M24 5v8m0 22v8M5 24h8m22 0h8M10 10l6 6m16 16 6 6m0-28-6 6m-16 16-6 6" stroke="#F2A13A" stroke-width="3" stroke-linecap="round"/></svg></span><span class="tech-copy"><strong>Problem Solving</strong><small>Breaking down problems into practical steps</small></span><span class="tech-kind">Core skill</span></article><article class="tech-item"><span class="tech-mark"><svg class="tech-logo" viewBox="0 0 48 48" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M18 16h12a6 6 0 0 1 6 6v11a6 6 0 0 1-6 6H18a6 6 0 0 1-6-6V22a6 6 0 0 1 6-6Z" stroke="#F16C6C" stroke-width="3"/><path d="M20 11 16 6m12 5 4-5M7 23h7m22 0h5M7 34h7m22 0h5" stroke="#F16C6C" stroke-width="2.5"/></svg></span><span class="tech-copy"><strong>Debugging</strong><small>Tracing issues and testing fixes</small></span><span class="tech-kind">Core skill</span></article><article class="tech-item"><span class="tech-mark"><svg class="tech-logo" viewBox="0 0 48 48" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><circle cx="17" cy="15" r="6" stroke="#60B7DB" stroke-width="3"/><circle cx="32" cy="17" r="5" stroke="#60B7DB" stroke-width="3"/><path d="M5 39c1-8 5-12 12-12s11 4 12 12M27 29c7-3 13 1 15 8" stroke="#60B7DB" stroke-width="3" stroke-linecap="round"/></svg></span><span class="tech-copy"><strong>Pair Programming</strong><small>Learning and building with a partner</small></span><span class="tech-kind">Teamwork</span></article><article class="tech-item"><span class="tech-mark"><svg class="tech-logo" viewBox="0 0 48 48" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="11" r="5" stroke="#68BD88" stroke-width="3"/><circle cx="10" cy="29" r="5" stroke="#68BD88" stroke-width="3"/><circle cx="38" cy="29" r="5" stroke="#68BD88" stroke-width="3"/><path d="m20 15-7 9m15-9 7 9M15 32l7 7m11-7-7 7" stroke="#68BD88" stroke-width="3"/></svg></span><span class="tech-copy"><strong>Collaboration</strong><small>Communicating and contributing in a team</small></span><span class="tech-kind">Teamwork</span></article></div></div><div class="tech-group" data-reveal><div class="tech-group-head"><span class="eyebrow">05 / TOOLKIT</span><h3>Computer literacy</h3><p>Everyday productivity and office applications</p></div><div class="tech-grid"><article class="tech-item"><span class="tech-mark"><svg class="tech-logo" viewBox="0 0 48 48" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="5" y="7" width="38" height="27" rx="3" stroke="#9E8BCA" stroke-width="3"/><path d="M17 41h14m-7-7v7" stroke="#9E8BCA" stroke-width="3"/></svg></span><span class="tech-copy"><strong>Computer Literacy</strong><small>Everyday computer workflows</small></span><span class="tech-kind">Foundation</span></article><article class="tech-item"><span class="tech-mark"><svg class="tech-logo" viewBox="0 0 48 48" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="5" y="5" width="38" height="38" rx="5" fill="#167C4A"/><path d="M17 14h20v20H17z" fill="#21A366"/><path d="m10 15 9 18m0-18-9 18" stroke="white" stroke-width="3"/></svg></span><span class="tech-copy"><strong>Microsoft Excel</strong><small>Spreadsheets and organising information</small></span><span class="tech-kind">Office</span></article><article class="tech-item"><span class="tech-mark"><svg class="tech-logo" viewBox="0 0 48 48" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="5" y="5" width="38" height="38" rx="5" fill="#A4373A"/><ellipse cx="22" cy="17" rx="10" ry="4" stroke="white" stroke-width="2.3"/><path d="M12 17v15c0 5 20 5 20 0V17M12 24c0 5 20 5 20 0" stroke="white" stroke-width="2.3"/></svg></span><span class="tech-copy"><strong>Microsoft Access</strong><small>Introductory relational database tool</small></span><span class="tech-kind">Office</span></article><article class="tech-item"><span class="tech-mark"><svg class="tech-logo" viewBox="0 0 48 48" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="5" y="5" width="38" height="38" rx="5" fill="#185ABD"/><path d="M19 13h18v22H19z" fill="#2B7CD3"/><path d="m9 16 5 17 4-12 4 12 5-17" stroke="white" stroke-width="2.4"/></svg></span><span class="tech-copy"><strong>Microsoft Word</strong><small>Document creation and formatting</small></span><span class="tech-kind">Office</span></article></div></div></div></div></section>
+<section class="section" id="projects"><div class="container"><div class="section-head" data-reveal><span class="eyebrow">SELECTED WORK · 2026</span><h2 class="section-title">Projects with a purpose.</h2><p class="section-sub">A mix of practical builds, learning projects and product ideas. Project artwork is illustrative; it represents each project's domain rather than a screenshot of its interface.</p></div><div class="projects-grid"><article class="project-card" data-reveal>
+      <div class="project-image"><img src="assets/project-01.webp" alt="A calm, comfortable guest room with warm natural light" loading="lazy"><span class="project-index">01</span></div>
+      <div class="project-content"><div class="project-topline"><span>SELECTED WORK</span><span class="project-dot"></span></div><h3>Thembalethu BnB</h3><p>A welcoming accommodation website for Thembalethu BnB in George. The experience focuses on presenting the rooms, amenities and booking information clearly, with a direct enquiry path for guests.</p><ul class="project-tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul><div class="project-actions"><span class="project-link unavailable" aria-disabled="true" title="Live project URL has not been supplied">View Live Project · link pending</span><span class="project-link unavailable" aria-disabled="true" title="Project repository URL has not been supplied">View Source Code · link pending</span></div></div>
+    </article><article class="project-card" data-reveal>
+      <div class="project-image"><img src="assets/project-02.webp" alt="A healthcare professional in a modern hospital corridor" loading="lazy"><span class="project-index">02</span></div>
+      <div class="project-content"><div class="project-topline"><span>SELECTED WORK</span><span class="project-dot"></span></div><h3>HealthSafe</h3><p>A Java microservices project focused on health-service data. My contribution included ingestion work to clean and process inconsistent CSV data, alongside service integration, testing and asynchronous messaging.</p><ul class="project-tags"><li>Java</li><li>Spring Boot</li><li>REST APIs</li><li>ActiveMQ</li></ul><div class="project-actions"><span class="project-link unavailable" aria-disabled="true" title="Live project URL has not been supplied">View Live Project · link pending</span><a class="project-link primary" href="https://github.com/Ndzipha-devloveper/sin-000-healthsafe" target="_blank" rel="noopener">View Source Code ↗</a></div></div>
+    </article><article class="project-card" data-reveal>
+      <div class="project-image"><img src="assets/project-03.webp" alt="A stylist working with a client in a salon" loading="lazy"><span class="project-index">03</span></div>
+      <div class="project-content"><div class="project-topline"><span>SELECTED WORK</span><span class="project-dot"></span></div><h3>HairBySentle</h3><p>A hair and beauty project designed around presenting products and services in a polished, approachable way. The project explores a clean customer-facing experience and a structured backend.</p><ul class="project-tags"><li>Java</li><li>Spring Boot</li><li>MySQL</li></ul><div class="project-actions"><span class="project-link unavailable" aria-disabled="true" title="Live project URL has not been supplied">View Live Project · link pending</span><span class="project-link unavailable" aria-disabled="true" title="Project repository URL has not been supplied">View Source Code · link pending</span></div></div>
+    </article><article class="project-card" data-reveal>
+      <div class="project-image"><img src="assets/project-04.webp" alt="A DJ performing at a live music event" loading="lazy"><span class="project-index">04</span></div>
+      <div class="project-content"><div class="project-topline"><span>SELECTED WORK</span><span class="project-dot"></span></div><h3>DJ Ntsira</h3><p>A personal platform concept for DJ Ntsira, bringing booking enquiries, music updates and event information together in one place for fans and event organisers.</p><ul class="project-tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul><div class="project-actions"><span class="project-link unavailable" aria-disabled="true" title="Live project URL has not been supplied">View Live Project · link pending</span><span class="project-link unavailable" aria-disabled="true" title="Project repository URL has not been supplied">View Source Code · link pending</span></div></div>
+    </article><article class="project-card" data-reveal>
+      <div class="project-image"><img src="assets/project-05.webp" alt="A football on a floodlit pitch with tactical markings" loading="lazy"><span class="project-index">05</span></div>
+      <div class="project-content"><div class="project-topline"><span>SELECTED WORK</span><span class="project-dot"></span></div><h3>SportPredictor</h3><p>A football prediction concept for people who are new to sports betting. It is intended to make match outlooks easier to understand by presenting possible win, draw and loss outcomes in a clear format.</p><ul class="project-tags"><li>Football data</li><li>Prediction logic</li><li>Web development</li></ul><div class="project-actions"><span class="project-link unavailable" aria-disabled="true" title="Live project URL has not been supplied">View Live Project · link pending</span><span class="project-link unavailable" aria-disabled="true" title="Project repository URL has not been supplied">View Source Code · link pending</span></div></div>
+    </article><article class="project-card" data-reveal>
+      <div class="project-image"><img src="assets/project-06.webp" alt="A modern data centre with illuminated server racks" loading="lazy"><span class="project-index">06</span></div>
+      <div class="project-content"><div class="project-topline"><span>SELECTED WORK</span><span class="project-dot"></span></div><h3>AWS Cloud Projects</h3><p>Practical cloud learning and deployment work, including an EC2-hosted portfolio and exploration of serverless services such as Lambda and SES for contact workflows.</p><ul class="project-tags"><li>AWS</li><li>EC2</li><li>Lambda</li><li>Python</li><li>SES</li></ul><div class="project-actions"><span class="project-link unavailable" aria-disabled="true" title="Live project URL has not been supplied">View Live Project · link pending</span><span class="project-link unavailable" aria-disabled="true" title="Project repository URL has not been supplied">View Source Code · link pending</span></div></div>
+    </article></div></div></section>
+<section class="section learning" id="learning"><div class="container"><div class="section-head" data-reveal><span class="eyebrow">ALWAYS IN PROGRESS</span><h2 class="section-title">Learning in motion.</h2><p class="section-sub">I keep connecting the dots — from writing code to designing services, integrating systems and understanding cloud deployment.</p></div><div class="learning-path">
+<div class="learning-step" data-reveal><span class="learning-node">01</span><h3>Build foundations</h3><p>Java, Python, object-oriented programming and problem solving.</p></div>
+<div class="learning-step" data-reveal><span class="learning-node">02</span><h3>Connect systems</h3><p>REST APIs, databases, microservices and asynchronous messaging.</p></div>
+<div class="learning-step" data-reveal><span class="learning-node">03</span><h3>Explore cloud</h3><p>AWS services, networking, compute and serverless workflows.</p></div>
+<div class="learning-step" data-reveal><span class="learning-node">04</span><h3>Keep shipping</h3><p>Testing, deployment, iteration and learning from real projects.</p></div>
+</div></div></section>
+<section class="section" id="experience"><div class="container"><div class="section-head" data-reveal><span class="eyebrow">THE JOURNEY SO FAR</span><h2 class="section-title">Education & experience.</h2></div><div class="timeline">
+<div class="timeline-item" data-reveal><span class="timeline-date">Current</span><div><h3>Final Year Software Engineering Student</h3><strong>WeThinkCode_</strong><p>Project-based learning in software engineering, backend development, testing, version control and collaborative problem solving.</p></div></div>
+<div class="timeline-item" data-reveal><span class="timeline-date">Current</span><div><h3>Peer Tutor / Tech Mentor</h3><strong>Student learning support</strong><p>Supporting fellow learners with programming concepts, debugging approaches and practical technical problem-solving.</p></div></div>
+<div class="timeline-item" data-reveal><span class="timeline-date">Previous studies</span><div><h3>ICT & Application Development</h3><strong>Durban University of Technology (DUT)</strong><p>Undertook studies in ICT and Application Development. This programme was not completed.</p></div></div><div class="timeline-item" data-reveal><span class="timeline-date">Previous</span><div><h3>NCV Level 4 — IT & Computer Science</h3><strong>College of Cape Town</strong><p>Built a foundation in information technology and computer science before progressing into software engineering.</p></div></div>
+</div></div></section>
+<section class="contact-band" id="contact"><div class="container contact-inner"><div><span class="eyebrow" style="color:#ffe0e4">HAVE A PROJECT OR OPPORTUNITY?</span><h2>Let's make something that matters.</h2><p>I'm interested in learning opportunities, internships, junior software roles and thoughtful collaborations.</p></div><a class="button" href="https://github.com/Ndzipha-devloveper" target="_blank" rel="noopener">Connect on GitHub <svg class="icon" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m0-6-9 9"/><path d="M18 13v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6"/></svg></a></div></section>
 </main>
-
-<footer>portfolio.java · Ndzipha-devloveper · built with HTML, CSS &amp; a bit of JS</footer>
+<footer class="container footer"><span>© <span id="year">2026</span> Siyamthanda Ndzipha</span><span>Designed with intention · Built with HTML, CSS & JavaScript</span><a href="#home">Back to top ↑</a></footer>
 
 <script src="js/script.js"></script>
-
 </body>
 </html>
