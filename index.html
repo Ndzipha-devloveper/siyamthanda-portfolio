@@ -380,7 +380,33 @@ html{scrollbar-width:thin;scrollbar-color:#f21d36 #0c0b10}
  if(typed && !reduced){const phrases=['I am a final-year Software Engineering student.','I am an Aspiring Cloud Engineer.','I am an Aspiring DevOps Engineer.','I build backend solutions and practical software.','I enjoy learning, solving problems and collaborating.'];let phrase=0,index=phrases[0].length,deleting=false;const tick=()=>{const current=phrases[phrase];typed.textContent=current.slice(0,index);let delay=deleting?34:62;if(!deleting&&index===current.length){deleting=true;delay=1650;}else if(deleting&&index===0){deleting=false;phrase=(phrase+1)%phrases.length;delay=350;}else index+=deleting?-1:1;window.setTimeout(tick,delay);};window.setTimeout(()=>{index=0;tick();},1600);}
 })();
 </script>
-<script>document.querySelectorAll("a[data-link-pending]").forEach(a=>a.addEventListener("click",e=>e.preventDefault()));</script><script>
+<script>
+document.querySelectorAll("a[data-link-pending]").forEach(a=>a.addEventListener("click",e=>e.preventDefault()));
+const sportPredictorCard=[...document.querySelectorAll(".project-card")].find(card=>card.querySelector("h3")?.textContent.trim()=="SportPredictor");
+if(sportPredictorCard){
+ sportPredictorCard.classList.add("sportpredictor-preview");
+ const preview=sportPredictorCard.querySelector(".project-image");
+ const previewImage=preview?.querySelector("img");
+ if(preview && previewImage){
+  previewImage.src="assets/Screenshot%202026-12-14%20144558.png?v=20261214";
+  previewImage.alt="BetPredict AI match signals dashboard";
+  previewImage.loading="eager";
+  previewImage.style.width="100%";
+  previewImage.style.height="100%";
+  previewImage.style.objectFit="cover";
+  previewImage.style.objectPosition="center";
+  previewImage.style.display="block";
+  preview.style.background="#0c0b10";
+ }
+ const liveLink=sportPredictorCard.querySelector("[data-link-pending=\"live\"]");
+ if(liveLink){
+  liveLink.href="https://ndzipha-devloveper.github.io/sportbets/";
+  liveLink.target="_blank";
+  liveLink.rel="noopener";
+  liveLink.removeAttribute("data-link-pending");
+ }
+}
+</script><script>
 (()=>{
  const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
  const $=(q,c=document)=>c.querySelector(q), $$=(q,c=document)=>[...c.querySelectorAll(q)];
