@@ -2,6 +2,19 @@
 (() => {
  const sportPredictorCard=[...document.querySelectorAll('.project-card')].find(card=>card.querySelector('h3')?.textContent.trim()==='SportPredictor');
  if(sportPredictorCard){
+  const preview=sportPredictorCard.querySelector('.project-image');
+  const previewImage=preview?.querySelector('img');
+  if(preview && previewImage){
+   previewImage.src='assets/Screenshot%202026-12-14%20144558.png';
+   previewImage.alt='BetPredict AI match signals dashboard';
+   previewImage.loading='eager';
+   previewImage.style.width='100%';
+   previewImage.style.height='100%';
+   previewImage.style.objectFit='cover';
+   previewImage.style.objectPosition='center';
+   previewImage.style.display='block';
+   preview.style.background='#0c0b10';
+  }
   const liveLink=sportPredictorCard.querySelector('[data-link-pending="live"]');
   if(liveLink){liveLink.href='https://ndzipha-devloveper.github.io/sportbets/';liveLink.target='_blank';liveLink.rel='noopener';liveLink.removeAttribute('data-link-pending');}
  }
