@@ -1,5 +1,10 @@
 
 (() => {
+ const sportPredictorCard=[...document.querySelectorAll('.project-card')].find(card=>card.querySelector('h3')?.textContent.trim()==='SportPredictor');
+ if(sportPredictorCard){
+  const liveLink=sportPredictorCard.querySelector('[data-link-pending="live"]');
+  if(liveLink){liveLink.href='https://ndzipha-devloveper.github.io/sportbets/';liveLink.target='_blank';liveLink.rel='noopener';liveLink.removeAttribute('data-link-pending');}
+ }
  const menu=document.getElementById('menuToggle'),nav=document.getElementById('navLinks');
  menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Close navigation':'Open navigation');nav.classList.toggle('open',open);});
  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open navigation');}));
